@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <rect width="900" height="250" rx="14" fill="#0d1b26"/>
+  <rect x="40" y="70" width="170" height="90" rx="12" fill="#16303f" stroke="#4fb9bd" stroke-width="2"/>
+  <text x="125" y="108" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">client</text>
+  <text x="125" y="135" fill="#8aa4b4" font-size="14" text-anchor="middle">./client PID "Hi"</text>
+  <rect x="690" y="70" width="170" height="90" rx="12" fill="#16303f" stroke="#4fb9bd" stroke-width="2"/>
+  <text x="775" y="108" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">server</text>
+  <text x="775" y="135" fill="#8aa4b4" font-size="14" text-anchor="middle">affiche « H »</text>
+  <text x="450" y="40" fill="#fff" font-size="16" text-anchor="middle">'H' = 0x48 = 0 1 0 0 1 0 0 0 (MSB d'abord)</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <g transform="translate(250,82)">
+      <rect x="0" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="22" y="20" fill="#cfd8df">0</text>
+      <rect x="50" y="0" width="44" height="30" rx="6" fill="#4fb9bd"/><text x="72" y="20" fill="#05222a">1</text>
+      <rect x="100" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="122" y="20" fill="#cfd8df">0</text>
+      <rect x="150" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="172" y="20" fill="#cfd8df">0</text>
+      <rect x="200" y="0" width="44" height="30" rx="6" fill="#4fb9bd"/><text x="222" y="20" fill="#05222a">1</text>
+      <rect x="250" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="272" y="20" fill="#cfd8df">0</text>
+      <rect x="300" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="322" y="20" fill="#cfd8df">0</text>
+      <rect x="350" y="0" width="44" height="30" rx="6" fill="#3a4654"/><text x="372" y="20" fill="#cfd8df">0</text>
+    </g>
+  </g>
+  <path d="M215 125 H680" stroke="#4fb9bd" stroke-width="2"/><path d="M680 125 l-10 -6 v12 z" fill="#4fb9bd"/>
+  <path d="M685 148 H220" stroke="#e7a54a" stroke-width="2" stroke-dasharray="6 5"/><path d="M220 148 l10 -6 v12 z" fill="#e7a54a"/>
+  <text x="450" y="178" fill="#e7a54a" font-size="14" text-anchor="middle">accusé de réception SIGUSR1 après chaque bit</text>
+  <g font-size="14">
+    <rect x="250" y="205" width="14" height="14" rx="3" fill="#4fb9bd"/><text x="272" y="217" fill="#cfd8df">bit 1 → SIGUSR1</text>
+    <rect x="470" y="205" width="14" height="14" rx="3" fill="#3a4654"/><text x="492" y="217" fill="#cfd8df">bit 0 → SIGUSR2</text>
+  </g>
+</svg>

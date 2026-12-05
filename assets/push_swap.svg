@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <rect width="900" height="300" rx="14" fill="#0d1b26"/>
+  <text x="450" y="38" fill="#fff" font-size="17" text-anchor="middle">Radix sort binaire : un passage par bit de l'index</text>
+  <g font-size="14" fill="#8aa4b4">
+    <text x="40" y="80">valeurs</text><text x="40" y="112">index</text><text x="40" y="144">binaire</text>
+  </g>
+  <g font-size="15" text-anchor="middle" font-weight="700">
+    <g fill="#cfd8df"><text x="170" y="80">42</text><text x="240" y="80">-7</text><text x="310" y="80">13</text><text x="380" y="80">0</text></g>
+    <g fill="#4fb9bd"><text x="170" y="112">3</text><text x="240" y="112">0</text><text x="310" y="112">2</text><text x="380" y="112">1</text></g>
+    <g fill="#fff" font-family="monospace"><text x="170" y="144">11</text><text x="240" y="144">00</text><text x="310" y="144">10</text><text x="380" y="144">01</text></g>
+  </g>
+  <line x1="440" y1="60" x2="440" y2="270" stroke="#2c4656"/>
+  <g font-size="14" fill="#cfd8df">
+    <rect x="470" y="65" width="390" height="56" rx="10" fill="#16303f"/>
+    <text x="490" y="89" font-weight="700" fill="#fff">bit i = 0 → pb</text><text x="490" y="110" fill="#8aa4b4">l'élément part dans la pile B</text>
+    <rect x="470" y="131" width="390" height="56" rx="10" fill="#16303f"/>
+    <text x="490" y="155" font-weight="700" fill="#fff">bit i = 1 → ra</text><text x="490" y="176" fill="#8aa4b4">l'élément reste dans A (rotation)</text>
+    <rect x="470" y="197" width="390" height="56" rx="10" fill="#16303f"/>
+    <text x="490" y="221" font-weight="700" fill="#fff">puis pa jusqu'à vider B</text><text x="490" y="242" fill="#8aa4b4">on recommence avec le bit suivant</text>
+  </g>
+  <text x="40" y="200" fill="#8aa4b4" font-size="14">Les valeurs sont d'abord remplacées par</text>
+  <text x="40" y="222" fill="#8aa4b4" font-size="14">leur rang (0 … n-1) : plus de négatifs,</text>
+  <text x="40" y="244" fill="#8aa4b4" font-size="14">et ⌈log₂ n⌉ passages suffisent.</text>
+</svg>

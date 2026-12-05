@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <rect width="900" height="210" rx="14" fill="#0d1b26"/>
+  <text x="40" y="45" fill="#8aa4b4" font-size="14">fichier</text>
+  <g font-family="monospace" font-size="16">
+    <rect x="120" y="25" width="740" height="32" rx="6" fill="#16303f"/>
+    <text x="135" y="47" fill="#cfd8df">Hello\nWorld\n42 Le Havre\n</text>
+  </g>
+  <text x="40" y="100" fill="#8aa4b4" font-size="14">read()</text>
+  <g font-family="monospace" font-size="15" text-anchor="middle">
+    <rect x="120" y="80" width="130" height="30" rx="6" fill="#4fb9bd"/><text x="185" y="100" fill="#05222a">Hello\nWo</text>
+    <rect x="256" y="80" width="130" height="30" rx="6" fill="#3a4654"/><text x="321" y="100" fill="#cfd8df">rld\n42 Le</text>
+    <rect x="392" y="80" width="130" height="30" rx="6" fill="#3a4654"/><text x="457" y="100" fill="#cfd8df"> Havre\n</text>
+  </g>
+  <text x="540" y="100" fill="#8aa4b4" font-size="13">blocs de BUFFER_SIZE octets</text>
+  <text x="40" y="160" fill="#8aa4b4" font-size="14">retour</text>
+  <g font-family="monospace" font-size="15">
+    <rect x="120" y="140" width="120" height="30" rx="6" fill="#16303f" stroke="#4fb9bd"/><text x="135" y="160" fill="#fff">"Hello\n"</text>
+    <rect x="256" y="140" width="190" height="30" rx="6" fill="#16303f" stroke="#e7a54a" stroke-dasharray="5 4"/><text x="270" y="160" fill="#e7a54a">reste : "Wo"</text>
+  </g>
+  <text x="470" y="160" fill="#8aa4b4" font-size="13">la variable statique garde le surplus pour l'appel suivant</text>
+</svg>
